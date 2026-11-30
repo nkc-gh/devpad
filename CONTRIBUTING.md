@@ -59,15 +59,18 @@ Update: [version_control/git_cmds.md, README.md ; Configs/README.md]
 - Keep the first line short and direct.
 - Use bullet points for additional details if needed.
 
-## File Naming
+## Naming Rules
 
-- Use **snake_case** for filenames .
+- Use **snake_case** for filenames and folders .
 - Examples:
   - `version_control/git_cmds.md`
   - `configs/wezterm/wezterm.lua`
   - `configs/fish/config.fish`
   - `configs/auto-cpufreq/auto-cpufreq.conf`
   - `docker/docker_commands.md`
+
+- **Except**, the document files like README.md or LICENSE etc, they should be written in **SCREAMING_SNAKE_CASE**.
+- For files with default names like `.gitignore`, use the preferred file name required by the format.
 
 ## Documentation Rules
 
