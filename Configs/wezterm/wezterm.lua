@@ -31,7 +31,7 @@ config.colors = {
 
 config.default_cursor_style = 'SteadyBar' -- applies SteadyBar means | instead of block cursor style
 
-config.enable_tab_bar = false -- disables tab bar
+config.enable_tab_bar = true -- disables tab bar
 
 config.scrollback_lines = 2000 -- scrollback limits to 2000 lines
 
